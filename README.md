@@ -5,15 +5,15 @@ A fully-featured **React Product Catalog** with shopping cart and favorites func
 ---
 
 ## Live Preview
-[Product Catalog Demo]()
-[GitHub](https://github.com/Vall-Re/Phone_Catalogue)
+- [Product Catalog Demo](https://vall-re.github.io/Phone_Catalogue/)
+- [GitHub](https://github.com/Vall-Re/Phone_Catalogue)
 
 ---
 
 ## Design
 The project is implemented according to the following designs:
-[**Original**](https://www.figma.com/design/xMK2Dy0mfBbJJSNctmOuLW/Phone-catalog--V2--Rounded-Style-1?node-id=0-1&p=f&t=YYdqITCv1ZLKqszH-0)
-[**Original Dark**](https://www.figma.com/design/BUusqCIMAWALqfBahnyIiH/Phone-catalog--V2--Original-Dark?node-id=0-1&p=f&t=TCAH5c8gg5m03QQA-0)
+- [**Original**](https://www.figma.com/design/xMK2Dy0mfBbJJSNctmOuLW/Phone-catalog--V2--Rounded-Style-1?node-id=0-1&p=f&t=YYdqITCv1ZLKqszH-0)
+- [**Original Dark**](https://www.figma.com/design/BUusqCIMAWALqfBahnyIiH/Phone-catalog--V2--Original-Dark?node-id=0-1&p=f&t=TCAH5c8gg5m03QQA-0)
 
 ---
 
@@ -73,15 +73,15 @@ The project is implemented according to the following designs:
 
 ## Clone the repository
 ```bash
-git clone https://github.com/your-username/react-product-catalog.git
-cd react-product-catalog
+git clone https://github.com/Vall-Re/Phone_Catalogue
+cd Phone_Catalogue
 Install dependencies
-```bash
+
 npm install
 # or
 yarn install
 Run the project
-```bash
+
 npm start
 # or
 yarn start
